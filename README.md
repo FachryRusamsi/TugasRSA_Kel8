@@ -106,8 +106,8 @@ $$\text{Enkripsi: } C = M^e \bmod n \qquad \text{Dekripsi: } M = C^d \bmod n$$
 ### 1. Clone Repositori
 
 ```bash
-git clone <url-repositori-anda>
-cd <nama-folder-repositori>
+git clone https://github.com/FachryRusamsi/TugasRSA_Kel8.git
+cd TugasRSA_Kel8
 ```
 
 ### 2. Buat Virtual Environment (Opsional namun Disarankan)
